@@ -1,0 +1,22 @@
+h1{background-color: aquamarine;font-size:50px;font-style: oblique;}
+h2{background-color: blueviolet;font-size: 50px;}
+body{background-color: bisque;}
+
+header{background-color: blue;
+height: 64px;}
+footer{background-color:darkseagreen;font-size: 50px;border-radius: 10px;}
+.intro {
+  display: flex;
+  flex-direction: column;
+}
+p
+{font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+  font-size: 20px;
+  text-align: center;font-weight: 100;}
+.serafin {justify-self: center;align-self: center;}
+.zubiri{justify-self: center;align-self: center; font-size: 50px;
+width: 40%;}
+.ciego{justify-self: center; align-self: center;width: 400px; font-size: 50px;}
+.titulo{font-size: 50px;color: blueviolet;}
+.maravillosa{font-size: 40;}
+li{font-size: 20px;}
